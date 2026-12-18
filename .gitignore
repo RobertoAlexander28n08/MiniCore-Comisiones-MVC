@@ -1,0 +1,18 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# SQLite local (se genera y siembra automáticamente al ejecutar Program.cs)
+*.db
+*.db-shm
+*.db-wal
+
+# Publish / Logs
+publish/
+*.log

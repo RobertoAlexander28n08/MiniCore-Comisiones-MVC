@@ -13,6 +13,7 @@ obj/
 *.db-shm
 *.db-wal
 
-# Publish / Logs
+# Publish / Logs / Docs locales
 publish/
 *.log
+*.docx

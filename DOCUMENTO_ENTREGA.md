@@ -21,7 +21,7 @@ La base de datos cuenta con **3 tablas relacionadas** (`Vendedores`, `Ventas` co
 ---
 
 ## Enlace del Proyecto Desplegado
-- **URL en producción:** `[COMPLETAR: https://tu-proyecto.onrender.com o enlace de tu hosting]`
+- **URL en producción:** https://minicore-comisiones-mvc.onrender.com
 
 ---
 

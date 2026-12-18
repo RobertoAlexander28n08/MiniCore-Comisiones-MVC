@@ -14,7 +14,7 @@ Proyecto desarrollado en **ASP.NET Core MVC (.NET 8)** con **Entity Framework Co
 
 ## Enlace del Proyecto Desplegado
 
-- **URL de la aplicación en producción:** `[COMPLETAR: Pegar aquí el enlace deployado, ej. https://tu-app.onrender.com o http://usuario-001-site1.itempurl.com]`
+- **URL de la aplicación en producción:** https://minicore-comisiones-mvc.onrender.com
 
 ---
 

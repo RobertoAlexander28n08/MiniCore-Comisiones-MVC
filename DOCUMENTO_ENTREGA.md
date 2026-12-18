@@ -9,7 +9,7 @@ La base de datos cuenta con **3 tablas relacionadas** (`Vendedores`, `Ventas` co
 ---
 
 ## Video Explicativo (Loom / YouTube Público)
-- **Enlace al video:** `[COMPLETAR: Pegar aquí el enlace público de Loom o YouTube]`
+- **Enlace al video:** https://youtu.be/HZAv8Mg-kN8
 
 *(Guía utilizada para la grabación disponible en `GUION_VIDEO.md`.)*
 

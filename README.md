@@ -6,7 +6,7 @@ Proyecto desarrollado en **ASP.NET Core MVC (.NET 8)** con **Entity Framework Co
 
 ## Video Explicativo
 
-- **Link del Video (Loom / YouTube):** `[COMPLETAR: Pegar aquí el enlace público de Loom o YouTube]`
+- **Link del Video (Loom / YouTube):** https://youtu.be/HZAv8Mg-kN8
 
 > En el video se explica paso a paso la arquitectura MVC del proyecto, el diseño relacional de las 3 tablas en Entity Framework Core, la carga inicial de datos (seed), el filtrado por rango de fechas y la lógica de cálculo de comisiones.
 
